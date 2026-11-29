@@ -417,6 +417,13 @@ STATIC_PAGES = [
         "(`npx domain-experts add <slug>`, the `/domain-expert` command).",
         "2026-11-26",
     ),
+    (
+        "claude-skills-where-to-find.html",
+        "Where to find Claude skills",
+        "Anthropic's plugin marketplaces, the anthropics/skills GitHub repo or a role library: "
+        "what each is, the install commands and how to choose.",
+        "2026-11-30",
+    ),
 ]
 
 # Descriptions all read "Use when a task needs the judgment of <role> — <triggers>".
