@@ -79,4 +79,4 @@ async function mapWithConcurrency(items, limit, fn) {
   return results;
 }
 
-module.exports = { REMOTE_RAW_BASE, DOWNLOAD_TIMEOUT_MS, UPDATE_CHECK_TIMEOUT_MS, MAX_REDIRECTS, fetchText, readRoleFile, mapWithConcurrency };
+module.exports = { UPDATE_CHECK_TIMEOUT_MS, fetchText, readRoleFile, mapWithConcurrency };
